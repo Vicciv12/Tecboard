@@ -1,0 +1,33 @@
+.lista-suspensa {
+    border-radius: 8px;
+    background-color: transparent;
+    border: 1px solid #4a4949;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 120%;
+    color: #FFFFFF;
+    padding: 8px 16px;
+    width: 100%;
+    box-sizing: border-box;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background-position: right 16px center;
+    background-repeat: no-repeat;
+    background-size: 16px;
+    padding-right: 40px;  
+    cursor: pointer;
+}
+
+.lista-suspensa:focus {
+    outline: none;
+    border-color: #007bff;
+}
+.lista-suspensa option {
+    background-color: #212121;
+    color: #FFFFFF;
+    padding: 8px;
+}
+.lista-suspensa option[value=""] {
+    color: #4a4949;
+}
